@@ -6,7 +6,7 @@
 **Focus district:** k = 37, Chakwal (code 205, Punjab)
 **My changes:** W1, an earlier year (37 is odd), and D1, a stricter threshold (37 mod 3 = 1)
 
-> I rebuilt this repository after the exam (24 Dec 2026) for my own record. It is not the version I submitted in the exam.
+
 
 **Language:** Python. Run from this folder:
 
