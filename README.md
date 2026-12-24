@@ -37,7 +37,7 @@ Both maps use the same classes (0 to 1, 1 to 5, 5 to 10, 10 to 20, 20 to 40%), s
 
 ![2018 and 2023](figures/w1_solar_2018_vs_2023.svg)
 
-**Prediction against result.** I was right that China's share was lower in 2018: 2.5% against 6.2% in 2023, which moves it from the 1 to 5 class up to 5 to 10. What I missed is the coverage. 171 map units have a 2018 value, two more than the 169 in 2023, because Ukraine and Lesotho have data for 2018 but not for 2023. So the set of gray countries is different in each year. Chapter 7 idea: missing data. A gray area means "no data", not zero, and it can change between years.
+**Prediction against result.** I was right that China's share was lower in 2018: 2.5% against 6.2% in 2023. What I missed is the coverage. 171 map units have a 2018 value, two more than the 169 in 2023, because Ukraine and Lesotho have data for 2018 but not for 2023. Chapter 7 idea: joining data to boundaries (Section 7.4). A unit with no match is just left gray, with no error, so the anti-join has to be checked again for every year. Both maps also share one set of breaks, as Section 7.6 asks for maps that are compared.
 
 ## Q14. District change D1: a stricter threshold
 
@@ -54,4 +54,4 @@ Gilgit-Baltistan, Azad Jammu and Kashmir and the five unsurveyed Balochistan dis
 
 ![FIES 4 and FIES 5](figures/d1_fies4_vs_fies5_fisher_jenks.svg)
 
-**Prediction against result.** I was right about the direction. Chakwal's share fell and its class went down from 2 to 1. But the fall was much bigger than I expected, from 8.6% to only 1.4%, because 12 of its 14 food-insecure households had a score of exactly 4. The breaks moved down too, with the top of class 1 going from 7.5 to 3.9. Even so, 23 of the 126 districts went up a class. Chapter 7 idea: Fisher-Jenks breaks are relative. They come from the data, so a class shows where a district stands against the others, not a fixed level.
+**Prediction against result.** I was right about the direction. Chakwal's share fell and its class went down from 2 to 1. But it fell much more than I expected, from 8.6% to 1.4%, because 12 of its 14 food-insecure households had a score of exactly 4. The breaks moved down too, with the top of class 1 going from 7.5 to 3.9, and 23 of the 126 districts went up a class. Chapter 7 idea: classification schemes (Section 7.6). Fisher-Jenks breaks follow the clusters in the data, so they change whenever the data change, and two maps classified this way cannot be compared.
